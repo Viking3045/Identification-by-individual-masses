@@ -157,16 +157,16 @@ function heightOfCollapse (){
   let cherry = ""
   const first = allClassesForOne.includes("1 клас")
   if(first === true){
-    cherry = "належить до 1 класу небезпечних речовин"
+    cherry = "належить до 1 класу об’єктів підвищеної небезпеки"
     // console.log("1111", first)
   } else if(first === false){
 const second = allClassesForOne.includes("2 клас")
 if(second === true){
-   cherry = "належить до 2 класу небезпечних речовин"
+   cherry = "належить до 2 класу об’єктів підвищеної небезпеки"
 } else if(second === false){
   const third = allClassesForOne.includes("3 клас")
   if(third ===true){
-     cherry = "належить до 3 класу небезпечних речовин"
+     cherry = "належить до 3 класу об’єктів підвищеної небезпеки"
   } else if(third === false){
     cherry = "не відноситься до об’єктів підвищеної небезпеки"
   }
